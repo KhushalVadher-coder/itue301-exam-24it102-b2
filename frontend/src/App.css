@@ -1,0 +1,550 @@
+
+/* ========================================
+   SWIFTPARCEL - GLOBAL STYLES
+======================================== */
+
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #17243a;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --navy: #14213d;
+  --background: #f4f7fb;
+  --surface: #ffffff;
+  --text: #17243a;
+  --muted: #718096;
+  --border: #e2e8f0;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --radius: 12px;
+  --shadow: 0 5px 20px rgba(25, 45, 80, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ========================================
+   MAIN LAYOUT
+======================================== */
+
+.container {
+  width: min(1100px, 92%);
+  margin: 35px auto;
+  min-height: 70vh;
+}
+
+main {
+  width: 100%;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+nav,
+.navbar,
+.nav-bar {
+  background: var(--navy);
+  color: white;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav h1,
+nav h2,
+.navbar h1,
+.navbar h2,
+.nav-bar h1 {
+  color: white;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+nav a,
+.navbar a,
+.nav-bar a {
+  color: #e2eaff;
+  font-weight: 600;
+  margin: 0 10px;
+}
+
+nav a:hover,
+.navbar a:hover,
+.nav-bar a:hover {
+  color: #93c5fd;
+}
+
+nav button,
+.navbar button,
+.nav-bar button {
+  background: var(--primary);
+  color: white;
+  padding: 9px 17px;
+  border-radius: 8px;
+}
+
+nav button:hover,
+.navbar button:hover,
+.nav-bar button:hover {
+  background: #3b82f6;
+}
+
+/* ========================================
+   LOGIN PAGE
+======================================== */
+
+.login-page {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  background: var(--surface);
+  padding: 38px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(25, 45, 80, 0.1);
+  border: 1px solid var(--border);
+}
+
+.login-card h1 {
+  color: var(--primary);
+  font-size: 32px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-top: 30px;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.login-card p {
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ========================================
+   FORMS AND INPUTS
+======================================== */
+
+form {
+  width: 100%;
+}
+
+form label,
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+  color: #334155;
+  margin: 16px 0 7px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: white;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #a0aec0;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+button,
+.btn {
+  font-weight: 650;
+  border-radius: 9px;
+}
+
+form button,
+.login-card button,
+.primary-btn,
+.btn-primary {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px 18px;
+  color: white;
+  background: var(--primary);
+  font-size: 15px;
+}
+
+form button:hover,
+.login-card button:hover,
+.primary-btn:hover,
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.secondary-btn,
+.btn-secondary {
+  background: #e8efff;
+  color: var(--primary);
+  padding: 10px 16px;
+}
+
+.danger-btn,
+.btn-danger {
+  background: #fee2e2;
+  color: var(--danger);
+  padding: 10px 16px;
+}
+
+.danger-btn:hover,
+.btn-danger:hover {
+  background: #fecaca;
+}
+
+/* ========================================
+   PAGE HEADINGS
+======================================== */
+
+.page-title {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+/* ========================================
+   CONTENT CARDS
+======================================== */
+
+.card,
+.form-card,
+.booking-card,
+.parcel-card,
+.agent-card,
+.dashboard-card {
+  background: var(--surface);
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 22px;
+}
+
+.card h2,
+.form-card h2,
+.booking-card h2,
+.parcel-card h2,
+.agent-card h2 {
+  margin-bottom: 16px;
+}
+
+/* ========================================
+   BOOK PARCEL PAGE
+======================================== */
+
+.booking-card,
+.form-card {
+  max-width: 750px;
+  margin: 25px auto;
+}
+
+.booking-card form,
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.estimate,
+.estimated-charge,
+.price-box {
+  background: #eff6ff;
+  color: var(--primary-dark);
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 18px;
+  font-weight: 700;
+}
+
+/* ========================================
+   MY PARCELS
+======================================== */
+
+.parcels-list,
+.parcel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.parcel-card {
+  margin: 0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.parcel-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(25, 45, 80, 0.12);
+}
+
+.parcel-card p {
+  margin: 9px 0;
+  color: #475569;
+}
+
+.parcel-card strong {
+  color: var(--navy);
+}
+
+/* ========================================
+   STATUS LABELS
+======================================== */
+
+.status,
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 750;
+  background: #dbeafe;
+  color: #1d4ed8;
+  text-transform: capitalize;
+}
+
+.status.delivered,
+.status-badge.delivered {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.cancelled,
+.status-badge.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status.in-transit,
+.status-badge.in-transit {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ========================================
+   AGENT PANEL
+======================================== */
+
+.agent-panel {
+  width: 100%;
+  margin: 25px auto;
+}
+
+.agent-panel h1,
+.agent-panel h2 {
+  margin-bottom: 20px;
+}
+
+.agent-panel button {
+  margin: 8px 5px 8px 0;
+}
+
+/* ========================================
+   TABLES
+======================================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: #eff4fc;
+  color: var(--navy);
+  font-size: 14px;
+}
+
+tr:hover td {
+  background: #f8faff;
+}
+
+/* ========================================
+   MESSAGES
+======================================== */
+
+.error,
+.error-message {
+  color: var(--danger);
+  background: #fef2f2;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.success,
+.success-message {
+  color: #15803d;
+  background: #f0fdf4;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.empty-state {
+  background: white;
+  padding: 35px;
+  text-align: center;
+  border-radius: var(--radius);
+  color: var(--muted);
+  border: 1px dashed #cbd5e1;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .container {
+    width: 94%;
+    margin: 22px auto;
+  }
+
+  nav,
+  .navbar,
+  .nav-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 5%;
+  }
+
+  nav a,
+  .navbar a,
+  .nav-bar a {
+    display: inline-block;
+    margin: 8px 8px 8px 0;
+  }
+
+  .login-card {
+    padding: 26px 20px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .card,
+  .form-card,
+  .booking-card,
+  .parcel-card,
+  .agent-card {
+    padding: 19px;
+  }
+
+  .parcels-list,
+  .parcel-list {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
